@@ -6,7 +6,17 @@ A React Native (Expo) app for TaskFlow. It talks to the same Spring Boot + JWT b
 - **Stack:** React Native 0.88, Expo SDK 58, Expo Router, TypeScript, React Query, Axios, expo-secure-store
 - **Runs on:** Android, iOS and web from one codebase
 
-**Demo video:** [Watch the app running on a real phone](https://youtube.com/shorts/m5GpGIp5LJA)
+**Try it live**
+
+- **Android app:** [download the APK](https://expo.dev/accounts/harika56/projects/taskflow-mobile/builds/3e3f604c-2d84-45be-b9f3-1f67427f4a8c) (open the link on an Android phone)
+- **Live API:** [Swagger docs](https://taskflow-api-9wqf.onrender.com/swagger-ui.html), hosted on Render with a Neon PostgreSQL database. It sleeps when idle, so the first request can take about a minute.
+- ## Try it live
+
+- **Android app (APK):** [Install TaskFlow](https://expo.dev/accounts/harika56/projects/taskflow-mobile/builds/3e3f604c-2d84-45be-b9f3-1f67427f4a8c)
+- **Live API docs:** [taskflow-api-9wqf.onrender.com/swagger-ui.html](https://taskflow-api-9wqf.onrender.com/swagger-ui.html)
+- Hosted on Render (backend) and Neon (PostgreSQL). The free server sleeps when idle, so the first login can take about a minute.
+
+**Demo video:** [watch the app running on a real phone](https://youtube.com/shorts/m5GpGIp5LJA)
 
 | Home | Task detail | Manager view | New task | Dark mode |
 |---|---|---|---|---|

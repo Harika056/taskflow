@@ -93,7 +93,9 @@ A refresh token cannot be used as an access token, and the reverse.
 `mobile/` is an Expo app (Android, iOS and web) on the same API: JWT sign-in with tokens in the device keychain,
 silent token refresh, role-based screens, a dashboard, searchable infinite-scroll task list, optimistic status
 changes, an offline cache, and create/edit forms for managers.
-[Demo video](https://youtube.com/shorts/m5GpGIp5LJA). Setup steps are in
+[Download the Android app](https://expo.dev/accounts/harika56/projects/taskflow-mobile/builds/3e3f604c-2d84-45be-b9f3-1f67427f4a8c) ·
+[Live API docs](https://taskflow-api-9wqf.onrender.com/swagger-ui.html) · [Demo video](https://youtube.com/shorts/m5GpGIp5LJA) · [Install the Android app](https://expo.dev/accounts/harika56/projects/taskflow-mobile/builds/3e3f604c-2d84-45be-b9f3-1f67427f4a8c) · [Live API docs](https://taskflow-api-9wqf.onrender.com/swagger-ui.html).
+Setup steps are in
 [`mobile/README.md`](mobile/README.md).
 
 ## Database index
