@@ -92,7 +92,8 @@ A refresh token cannot be used as an access token, and the reverse.
 
 `mobile/` is an Expo app (Android, iOS and web) on the same API: JWT sign-in with tokens in the device keychain,
 silent token refresh, role-based screens, a dashboard, searchable infinite-scroll task list, optimistic status
-changes, an offline cache, and create/edit forms for managers. Setup steps are in
+changes, an offline cache, and create/edit forms for managers.
+[Demo video](https://youtube.com/shorts/m5GpGIp5LJA). Setup steps are in
 [`mobile/README.md`](mobile/README.md).
 
 ## Database index

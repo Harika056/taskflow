@@ -6,6 +6,12 @@ A React Native (Expo) app for TaskFlow. It talks to the same Spring Boot + JWT b
 - **Stack:** React Native 0.88, Expo SDK 58, Expo Router, TypeScript, React Query, Axios, expo-secure-store
 - **Runs on:** Android, iOS and web from one codebase
 
+**Demo video:** [Watch the app running on a real phone](https://youtube.com/shorts/m5GpGIp5LJA)
+
+| Home | Task detail | Manager view | New task | Dark mode |
+|---|---|---|---|---|
+| ![Home](docs/screenshots/home.png) | ![Task detail](docs/screenshots/task-detail.png) | ![Manager task list](docs/screenshots/manager-tasks.png) | ![New task form](docs/screenshots/new-task.png) | ![Dark mode](docs/screenshots/dark-mode.png) |
+
 ## Features
 
 - **JWT sign-in and sign-up.** Tokens are kept in the device keychain/keystore (expo-secure-store), not plain storage.
