@@ -26,10 +26,22 @@
     "scheme": "taskflow",
     "plugins": [
       "expo-router",
-      "expo-secure-store"
+      "expo-secure-store",
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": false
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "a8caec3e-9a2d-4c3d-9427-bec9d7af0192"
+      }
+    },
+    "owner": "harika56"
   }
 }

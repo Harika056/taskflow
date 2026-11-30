@@ -1,0 +1,9 @@
+{
+  "build": {
+    "preview": {
+      "android": { "buildType": "apk" },
+      "distribution": "internal",
+      "env": { "EXPO_PUBLIC_API_URL": "https://taskflow-api-9wqf.onrender.com" }
+    }
+  }
+}
