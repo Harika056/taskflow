@@ -1,10 +1,12 @@
 # TaskFlow
 
 A role-based task management app. A Spring Boot 3 REST API secured with JWT, backed by PostgreSQL, with a
-React + TypeScript Kanban board (`frontend/`, also called TaskBoard-UI) on top of it.
+React + TypeScript Kanban board (`frontend/`, also called TaskBoard-UI) and a React Native mobile app (`mobile/`)
+on top of it.
 
 - **Backend:** Java 17, Spring Boot 3, Spring Security (stateless JWT), Spring Data JPA, PostgreSQL, springdoc OpenAPI
 - **Frontend:** React 18, TypeScript, React Query, Axios, Tailwind CSS, Vite
+- **Mobile:** React Native, Expo, Expo Router, TypeScript, React Query, expo-secure-store ([`mobile/README.md`](mobile/README.md))
 - **Tooling:** JUnit 5 + MockMvc integration tests, Vitest, Docker Compose, GitHub Actions
 
 ## Run it (Docker, one command)
@@ -85,6 +87,13 @@ A refresh token cannot be used as an access token, and the reverse.
 - Expired access tokens are refreshed silently (one refresh shared by all waiting requests) and the failed request
   is retried. If the refresh fails the user is sent to the login page.
 - The New task form saves its draft in `sessionStorage`, so a reload or forced re-login does not lose it.
+
+## Mobile app
+
+`mobile/` is an Expo app (Android, iOS and web) on the same API: JWT sign-in with tokens in the device keychain,
+silent token refresh, role-based screens, a dashboard, searchable infinite-scroll task list, optimistic status
+changes, an offline cache, and create/edit forms for managers. Setup steps are in
+[`mobile/README.md`](mobile/README.md).
 
 ## Database index
 
